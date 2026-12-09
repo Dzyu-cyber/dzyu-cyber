@@ -15,7 +15,6 @@
 <br/>
 
 <!-- Top Badges -->
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Aetheris-00d4ff?style=for-the-badge&logoColor=white)](https://aetheris-website-topaz.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Danish_Mohammed-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danish-mohammed-4116a7324/)
 [![Email](https://img.shields.io/badge/Gmail-ddanishhmohd@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ddanishhmohd@gmail.com)
 
@@ -35,8 +34,8 @@
 ```python
 class Danish:
     name        = "Danish Mohammed"
-    role        = "CS Student & Full-Stack Developer"
-    passions    = ["AI/ML", "Full-Stack Dev", "Problem Solving"]
+    role        = "CS Student | AI/ML & Full-Stack Developer"
+    passions    = ["AI/ML", "Full-Stack Systems", "Problem Solving"]
     building    = "Intelligent, impactful digital products"
     mantra      = "Where Logic Meets Creativity"
     chess_elo   = "still_climbing 📈"
@@ -45,9 +44,9 @@ class Danish:
 
 <br/>
 
-- 🎓 Computer Science student passionate about **AI/ML** and building real-world products
-- 🚀 Focused on creating **scalable solutions** at the intersection of tech and design
-- 🤖 AI/ML geek obsessed with **LLMs, RAG pipelines, and futuristic automation**
+- 🎓 Computer Science student focused on **AI/ML** and end-to-end **full-stack systems**
+- 🚀 Building production-minded apps spanning **Java/Spring Boot**, **FastAPI**, **Node.js**, and **React**
+- 🤖 AI/ML builder working with **LLMs, RAG pipelines, and semantic vector search**
 - ♟️ Chess enthusiast — strategy and pattern recognition fuel my problem-solving approach
 - 💡 I believe the intersection of **engineering and design** is where magic happens
 
@@ -66,18 +65,20 @@ class Danish:
 
 ### 💻 Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### 🌐 Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ### ⚙️ Backend & APIs
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ### 🤖 AI / ML
@@ -85,17 +86,15 @@ class Danish:
 ![LLM Integration](https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-00d4ff?style=for-the-badge&logo=databricks&logoColor=white)
 
-### 🗄️ Databases & Cloud
+### 🗄️ Databases & ORM
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-### 🧰 Tools & Others
+### 🧰 Tools & Foundations
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![DSA](https://img.shields.io/badge/DSA_%26_CP-FF4500?style=for-the-badge&logo=leetcode&logoColor=white)
+![DSA](https://img.shields.io/badge/DSA-FF4500?style=for-the-badge&logo=leetcode&logoColor=white)
 
 </div>
 
@@ -114,30 +113,32 @@ class Danish:
 <tr>
 <td width="50%" valign="top">
 
+### 🛒 Metis
+> Full-stack e-commerce platform with an **AI shopping assistant** featuring multi-turn text & browser voice chat, semantic **RAG** product recommendations, live stock validation, and a **Spring Boot** commerce backend.
+
+<br/>
+
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
 ### 🤖 Noesis AI
-> AI-powered customer support SaaS platform using **RAG pipelines**, vector search, and LLM integration to deliver intelligent, context-aware business automation.
+> Multi-tenant AI customer support SaaS powered by **RAG pipelines**, **pgvector** semantic search, **Gemini** integration, and a zero-dependency embeddable chat widget.
 
 <br/>
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![LLM](https://img.shields.io/badge/-LLM-412991?style=flat-square&logo=openai&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛍️ Elvaré
-> Modern full-stack **fashion e-commerce** platform featuring scalable architecture, premium UI/UX, secure payments, and advanced product management systems.
-
-<br/>
-
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </td>
 </tr>
@@ -157,8 +158,8 @@ class Danish:
 <div align="center">
 
 ```
-🌐  I love building sleek, modern web experiences and digital products
-🤖  AI/ML geek obsessed with futuristic tech — LLMs, agents & RAG pipelines
+🌐  I love building sleek, modern web experiences and scalable backends
+🤖  AI/ML geek obsessed with LLMs, RAG pipelines & intelligent assistants
 ♟️  Chess enthusiast — strategy and pattern recognition fuel my analytical thinking
 🔮  I believe the intersection of design & engineering is where magic happens
 ```
@@ -176,10 +177,6 @@ class Danish:
 
 <div align="center">
 
-<a href="https://aetheris-website-topaz.vercel.app/">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Aetheris-00d4ff?style=for-the-badge" alt="Portfolio"/>
-</a>
-&nbsp;
 <a href="https://www.linkedin.com/in/danish-mohammed-4116a7324/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
